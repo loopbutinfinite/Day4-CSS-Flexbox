@@ -1,0 +1,15 @@
+body {
+    margin: 10px;
+}
+
+.container {
+    border: 3px solid lightgray;
+}
+
+/* 1 rem= 16px */
+.box {
+    width: 3rem;
+    height: 3rem;
+    background-color: gold;
+    margin: 1 rem;
+}
